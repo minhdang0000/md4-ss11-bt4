@@ -1,5 +1,6 @@
 package com.example.pharmacyservice.config;
 
+import com.example.pharmacyservice.service.PharmacyAlertSubscriber;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.data.redis.connection.RedisConnectionFactory;
